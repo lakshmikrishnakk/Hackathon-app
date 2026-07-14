@@ -36,7 +36,7 @@ const Add = () => {
 
 
         console.log(input)
-        axios.post("http://localhost:2000/add-hackathon", input).then(
+        axios.post("http://localhost:3000/add-hackathon", input).then(
 
             (response) => {
 
